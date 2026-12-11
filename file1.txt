@@ -1,3 +1,8 @@
-hi1
+git checkoiuthi1
 hi
+<<g<<<<< HEAD
 hi2
+=======
+ff
+>>>>>>> f4386dc (fb1 changes)
+gg
